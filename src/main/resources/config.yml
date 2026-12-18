@@ -1,0 +1,9 @@
+# EAuctions configuration
+settings:
+  max-active-auctions-per-player: 10
+  minimum-price: 1.0
+  maximum-price: 1000000000000.0
+  confirmation-enabled-by-default: true
+
+messages:
+  prefix: "&8[&bEAuctions&8] "

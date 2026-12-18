@@ -1,0 +1,24 @@
+name: EAuctions
+version: 1.0.0
+main: com.elyther.eauctions.EAuctions
+api-version: '1.21'
+author: Elyther
+description: Vault-supported Auction House for ElytherSMP
+depend:
+  - Vault
+
+commands:
+  ah:
+    description: Auction House
+    usage: /ah [sell|reload|toggle|search]
+    aliases: [auction, auctions]
+
+permissions:
+  eauctions.use:
+    default: true
+  eauctions.sell:
+    default: true
+  eauctions.reload:
+    default: op
+  eauctions.toggle:
+    default: op
