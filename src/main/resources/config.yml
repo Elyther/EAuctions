@@ -1,7 +1,0 @@
-auction:
-  currency-symbol: "$"
-  min-price: 1.0
-  max-price: 1000000000000.0
-  max-active-per-player: 5
-
-purchase-confirmation: true
