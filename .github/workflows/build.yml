@@ -1,10 +1,12 @@
-name: Build EAuctions
+name: EAuctions Build
 
 on:
   push:
     branches:
       - main
-
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
@@ -12,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Setup Java 25
@@ -25,7 +27,7 @@ jobs:
       - name: Build with Maven
         run: mvn -B clean package
 
-      - name: Upload EAuctions JAR
+      - name: Upload plugin
         uses: actions/upload-artifact@v4
         with:
           name: EAuctions
