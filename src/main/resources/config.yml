@@ -1,9 +1,37 @@
-# EAuctions configuration
 settings:
-  max-active-auctions-per-player: 10
-  minimum-price: 1.0
-  maximum-price: 1000000000000.0
+
+  # Default purchase confirmation
   confirmation-enabled-by-default: true
 
+  # Maximum active auctions per player
+  max-active-auctions-per-player: 10
+
+  # Minimum auction price
+  minimum-price: 1.0
+
+  # Maximum auction price
+  maximum-price: 1000000000000.0
+
 messages:
+
   prefix: "&8[&bEAuctions&8] "
+
+  no-permission: "&cYou don't have permission."
+
+  auction-created: "&aYour auction has been created."
+
+  auction-sold: "&aYour item has been sold."
+
+  auction-not-found: "&cThis auction no longer exists."
+
+  insufficient-money: "&cYou don't have enough money."
+
+  inventory-full: "&cYour inventory is full."
+
+  purchase-success: "&aPurchase successful."
+
+  purchase-failed: "&cPurchase failed."
+
+  favorite-added: "&aAdded to favorites."
+
+  favorite-removed: "&eRemoved from favorites."
